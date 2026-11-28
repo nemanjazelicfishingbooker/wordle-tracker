@@ -1,6 +1,6 @@
 {
-  "streak": 36,
-  "last_date": "2026-11-27",
+  "streak": 0,
+  "last_date": "2026-11-28",
   "users": {
     "720662838447702311": {
       "display_name": "ja samuel ivana",
@@ -15,7 +15,7 @@
         "6": 9,
         "X": 4
       },
-      "current_streak": 5,
+      "current_streak": 0,
       "best_streak": 13,
       "best_count": 22
     },
@@ -49,7 +49,7 @@
         "6": 8,
         "X": 4
       },
-      "current_streak": 6,
+      "current_streak": 0,
       "best_streak": 13,
       "best_count": 30
     },
@@ -101,7 +101,7 @@
         "6": 5,
         "X": 3
       },
-      "current_streak": 2,
+      "current_streak": 0,
       "best_streak": 11
     },
     "538467169197883393": {
@@ -1252,6 +1252,10 @@
         "720662838447702311": "4",
         "279955599658319872": "4"
       }
+    },
+    {
+      "date": "2026-11-28",
+      "results": {}
     }
   ]
 }
