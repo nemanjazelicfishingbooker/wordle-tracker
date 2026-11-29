@@ -1,21 +1,21 @@
 {
-  "streak": 0,
-  "last_date": "2026-11-28",
+  "streak": 37,
+  "last_date": "2026-11-29",
   "users": {
     "720662838447702311": {
       "display_name": "ja samuel ivana",
-      "total_games": 74,
-      "total_wins": 70,
+      "total_games": 75,
+      "total_wins": 71,
       "score_counts": {
         "1": 0,
         "2": 3,
         "3": 16,
         "4": 22,
-        "5": 20,
+        "5": 21,
         "6": 9,
         "X": 4
       },
-      "current_streak": 0,
+      "current_streak": 1,
       "best_streak": 13,
       "best_count": 22
     },
@@ -38,20 +38,20 @@
     },
     "279955599658319872": {
       "display_name": "Hiibriid",
-      "total_games": 87,
-      "total_wins": 83,
+      "total_games": 88,
+      "total_wins": 84,
       "score_counts": {
         "1": 0,
         "2": 2,
-        "3": 16,
+        "3": 17,
         "4": 38,
         "5": 19,
         "6": 8,
         "X": 4
       },
-      "current_streak": 0,
+      "current_streak": 1,
       "best_streak": 13,
-      "best_count": 30
+      "best_count": 31
     },
     "478225390511456269": {
       "display_name": "Vucko",
@@ -89,8 +89,8 @@
     },
     "823895983347335189": {
       "display_name": "Mikumare",
-      "total_games": 77,
-      "total_wins": 74,
+      "total_games": 78,
+      "total_wins": 75,
       "best_count": 36,
       "score_counts": {
         "1": 1,
@@ -98,10 +98,10 @@
         "3": 25,
         "4": 24,
         "5": 18,
-        "6": 5,
+        "6": 6,
         "X": 3
       },
-      "current_streak": 0,
+      "current_streak": 1,
       "best_streak": 11
     },
     "538467169197883393": {
@@ -174,7 +174,7 @@
     },
     "703204207083126807": {
       "display_name": "Jovana",
-      "total_games": 26,
+      "total_games": 27,
       "total_wins": 22,
       "best_count": 6,
       "score_counts": {
@@ -184,7 +184,7 @@
         "4": 3,
         "5": 10,
         "6": 3,
-        "X": 4
+        "X": 5
       },
       "current_streak": 0,
       "best_streak": 6
@@ -1256,6 +1256,15 @@
     {
       "date": "2026-11-28",
       "results": {}
+    },
+    {
+      "date": "2026-11-29",
+      "results": {
+        "720662838447702311": "5",
+        "823895983347335189": "6",
+        "703204207083126807": "X",
+        "279955599658319872": "3"
+      }
     }
   ]
 }
