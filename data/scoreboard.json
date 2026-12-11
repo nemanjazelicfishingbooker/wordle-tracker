@@ -1,23 +1,23 @@
 {
-  "streak": 11,
-  "last_date": "2026-12-10",
+  "streak": 12,
+  "last_date": "2026-12-11",
   "users": {
     "720662838447702311": {
       "display_name": "Cmar ti je otkazao poslusnost?",
-      "total_games": 83,
-      "total_wins": 78,
+      "total_games": 84,
+      "total_wins": 79,
       "score_counts": {
         "1": 0,
         "2": 4,
-        "3": 18,
+        "3": 19,
         "4": 24,
         "5": 23,
         "6": 9,
         "X": 5
       },
-      "current_streak": 1,
+      "current_streak": 2,
       "best_streak": 13,
-      "best_count": 26
+      "best_count": 27
     },
     "507284396919750657": {
       "display_name": "Radenovic",
@@ -49,7 +49,7 @@
         "6": 9,
         "X": 5
       },
-      "current_streak": 1,
+      "current_streak": 0,
       "best_streak": 13,
       "best_count": 32
     },
@@ -72,36 +72,36 @@
     },
     "282892046283571201": {
       "display_name": "Muscle mommy",
-      "total_games": 69,
-      "total_wins": 67,
+      "total_games": 70,
+      "total_wins": 68,
       "best_count": 29,
       "score_counts": {
         "1": 0,
         "2": 1,
         "3": 24,
-        "4": 26,
+        "4": 27,
         "5": 10,
         "6": 6,
         "X": 2
       },
-      "current_streak": 4,
+      "current_streak": 5,
       "best_streak": 10
     },
     "823895983347335189": {
       "display_name": "Mikumare",
-      "total_games": 86,
-      "total_wins": 82,
+      "total_games": 87,
+      "total_wins": 83,
       "best_count": 40,
       "score_counts": {
         "1": 1,
         "2": 1,
         "3": 26,
         "4": 28,
-        "5": 19,
+        "5": 20,
         "6": 7,
         "X": 4
       },
-      "current_streak": 0,
+      "current_streak": 1,
       "best_streak": 11
     },
     "538467169197883393": {
@@ -174,19 +174,19 @@
     },
     "703204207083126807": {
       "display_name": "Jovana",
-      "total_games": 34,
-      "total_wins": 29,
+      "total_games": 35,
+      "total_wins": 30,
       "best_count": 9,
       "score_counts": {
         "1": 0,
         "2": 2,
         "3": 6,
         "4": 6,
-        "5": 11,
+        "5": 12,
         "6": 4,
         "X": 5
       },
-      "current_streak": 0,
+      "current_streak": 1,
       "best_streak": 6
     },
     "449975309241155594": {
@@ -207,8 +207,8 @@
       "best_streak": 1
     },
     "457449407571296256": {
-      "display_name": "Fearless",
-      "total_games": 1,
+      "display_name": "MIMI",
+      "total_games": 2,
       "total_wins": 0,
       "best_count": 0,
       "score_counts": {
@@ -218,7 +218,7 @@
         "4": 0,
         "5": 0,
         "6": 0,
-        "X": 1
+        "X": 2
       },
       "current_streak": 0,
       "best_streak": 0
@@ -1362,6 +1362,16 @@
         "282892046283571201": "3",
         "720662838447702311": "4",
         "279955599658319872": "5"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "results": {
+        "720662838447702311": "3",
+        "703204207083126807": "5",
+        "823895983347335189": "5",
+        "282892046283571201": "4",
+        "457449407571296256": "X"
       }
     }
   ]
