@@ -1,10 +1,10 @@
 {
-  "streak": 10,
-  "last_date": "2026-12-20",
+  "streak": 11,
+  "last_date": "2026-12-21",
   "users": {
     "720662838447702311": {
       "display_name": "Cmar ti je otkazao poslusnost?",
-      "total_games": 90,
+      "total_games": 91,
       "total_wins": 83,
       "score_counts": {
         "1": 0,
@@ -13,7 +13,7 @@
         "4": 27,
         "5": 23,
         "6": 10,
-        "X": 7
+        "X": 8
       },
       "current_streak": 0,
       "best_streak": 13,
@@ -38,7 +38,7 @@
     },
     "279955599658319872": {
       "display_name": "Hiibriid",
-      "total_games": 102,
+      "total_games": 103,
       "total_wins": 96,
       "score_counts": {
         "1": 0,
@@ -47,9 +47,9 @@
         "4": 41,
         "5": 24,
         "6": 9,
-        "X": 6
+        "X": 7
       },
-      "current_streak": 2,
+      "current_streak": 0,
       "best_streak": 13,
       "best_count": 33
     },
@@ -72,25 +72,25 @@
     },
     "282892046283571201": {
       "display_name": "Muscle mommy",
-      "total_games": 77,
-      "total_wins": 75,
-      "best_count": 32,
+      "total_games": 78,
+      "total_wins": 76,
+      "best_count": 33,
       "score_counts": {
         "1": 0,
         "2": 2,
         "3": 25,
         "4": 29,
-        "5": 12,
+        "5": 13,
         "6": 7,
         "X": 2
       },
-      "current_streak": 7,
+      "current_streak": 8,
       "best_streak": 10
     },
     "823895983347335189": {
       "display_name": "Mikumare",
-      "total_games": 94,
-      "total_wins": 88,
+      "total_games": 95,
+      "total_wins": 89,
       "best_count": 41,
       "score_counts": {
         "1": 1,
@@ -98,16 +98,16 @@
         "3": 26,
         "4": 29,
         "5": 23,
-        "6": 8,
+        "6": 9,
         "X": 6
       },
-      "current_streak": 0,
+      "current_streak": 1,
       "best_streak": 11
     },
     "538467169197883393": {
       "display_name": "StrUjka",
-      "total_games": 37,
-      "total_wins": 28,
+      "total_games": 38,
+      "total_wins": 29,
       "best_count": 11,
       "score_counts": {
         "1": 0,
@@ -115,10 +115,10 @@
         "3": 8,
         "4": 5,
         "5": 9,
-        "6": 4,
+        "6": 5,
         "X": 9
       },
-      "current_streak": 0,
+      "current_streak": 1,
       "best_streak": 6
     },
     "706224122685948018": {
@@ -174,7 +174,7 @@
     },
     "703204207083126807": {
       "display_name": "Jovana",
-      "total_games": 41,
+      "total_games": 42,
       "total_wins": 35,
       "best_count": 10,
       "score_counts": {
@@ -184,9 +184,9 @@
         "4": 6,
         "5": 15,
         "6": 5,
-        "X": 6
+        "X": 7
       },
-      "current_streak": 1,
+      "current_streak": 0,
       "best_streak": 6
     },
     "449975309241155594": {
@@ -1450,6 +1450,17 @@
         "282892046283571201": "4",
         "279955599658319872": "5",
         "703204207083126807": "6"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "results": {
+        "282892046283571201": "5",
+        "823895983347335189": "6",
+        "279955599658319872": "X",
+        "720662838447702311": "X",
+        "703204207083126807": "X",
+        "538467169197883393": "6"
       }
     }
   ]
