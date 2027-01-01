@@ -1,21 +1,21 @@
 {
-  "streak": 21,
-  "last_date": "2026-12-31",
+  "streak": 22,
+  "last_date": "2027-01-01",
   "users": {
     "720662838447702311": {
       "display_name": "Cmar ti je otkazao poslusnost?",
-      "total_games": 100,
-      "total_wins": 89,
+      "total_games": 101,
+      "total_wins": 90,
       "score_counts": {
         "1": 0,
         "2": 4,
         "3": 20,
-        "4": 30,
+        "4": 31,
         "5": 24,
         "6": 11,
         "X": 11
       },
-      "current_streak": 0,
+      "current_streak": 1,
       "best_streak": 13,
       "best_count": 30
     },
@@ -38,20 +38,20 @@
     },
     "279955599658319872": {
       "display_name": "Hiibriid",
-      "total_games": 111,
-      "total_wins": 104,
+      "total_games": 112,
+      "total_wins": 105,
       "score_counts": {
         "1": 0,
         "2": 4,
-        "3": 22,
+        "3": 23,
         "4": 43,
         "5": 26,
         "6": 9,
         "X": 7
       },
-      "current_streak": 0,
+      "current_streak": 1,
       "best_streak": 13,
-      "best_count": 38
+      "best_count": 39
     },
     "478225390511456269": {
       "display_name": "Vucko",
@@ -84,7 +84,7 @@
         "6": 7,
         "X": 2
       },
-      "current_streak": 3,
+      "current_streak": 0,
       "best_streak": 14
     },
     "823895983347335189": {
@@ -101,7 +101,7 @@
         "6": 9,
         "X": 7
       },
-      "current_streak": 1,
+      "current_streak": 0,
       "best_streak": 11
     },
     "538467169197883393": {
@@ -174,20 +174,20 @@
     },
     "703204207083126807": {
       "display_name": "Jovana",
-      "total_games": 52,
-      "total_wins": 45,
+      "total_games": 53,
+      "total_wins": 46,
       "best_count": 14,
       "score_counts": {
         "1": 0,
         "2": 3,
         "3": 7,
         "4": 13,
-        "5": 16,
+        "5": 17,
         "6": 6,
         "X": 7
       },
-      "current_streak": 10,
-      "best_streak": 10
+      "current_streak": 11,
+      "best_streak": 11
     },
     "449975309241155594": {
       "display_name": "djurdj1na",
@@ -1560,6 +1560,14 @@
         "282892046283571201": "5",
         "823895983347335189": "4",
         "720662838447702311": "X"
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "results": {
+        "279955599658319872": "3",
+        "720662838447702311": "4",
+        "703204207083126807": "5"
       }
     }
   ]
